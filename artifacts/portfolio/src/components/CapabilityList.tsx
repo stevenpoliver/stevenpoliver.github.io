@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 
 const capabilities = [
-  "Microsoft 365 / Intune / Autopilot",
-  "Cyber Security Architecture",
-  "Identity & Access Management",
-  "Privileged Access Management",
-  "Modern Device Management",
-  "Delivery Enablement Platforms",
-  "Governance-Aligned Solution Design"
+  "Cybersecurity Strategy & Roadmaps",
+  "Secure by Design / Secure by Default",
+  "Governance, Risk & Architectural Assurance",
+  "Critical Infrastructure & Regulatory Alignment",
+  "Zero Trust, Identity & Privileged Access",
+  "Cloud & Endpoint Security",
+  "AI Adoption & Security Governance"
 ];
 
 export default function CapabilityList() {
@@ -31,7 +31,7 @@ export default function CapabilityList() {
               viewport={{ once: true }}
               className="text-3xl font-bold tracking-tight mb-4"
             >
-              Bridging architecture, security, and delivery execution
+              Connecting strategic intent with practical decisions
             </motion.h2>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
@@ -40,7 +40,7 @@ export default function CapabilityList() {
               transition={{ delay: 0.1 }}
               className="text-lg text-muted-foreground leading-relaxed"
             >
-              My work typically sits at the intersection of strategy and execution. I enjoy turning broad initiatives into workable structures, practical platforms, and clearer delivery paths.
+              I’m most useful where business priorities, security obligations and technical realities meet. I help make the trade-offs clear, challenge assumptions and shape a practical way forward—so architectural direction can translate into sustainable delivery.
             </motion.p>
           </div>
 

@@ -25,7 +25,7 @@ export default function Connect() {
             Let's Connect
           </motion.div>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-10 text-foreground relative z-10">
-            Want to explore my work, collaborate, or check out what I'm building next?
+            Let’s talk about enterprise cybersecurity, architecture and responsible AI adoption.
           </h2>
 
           <div className="flex flex-wrap justify-center gap-4 relative z-10">

@@ -7,7 +7,7 @@ export default function Footer() {
         
         <div className="flex flex-col text-center md:text-left">
           <span className="font-bold text-foreground">Steven Oliver</span>
-          <span className="text-sm text-muted-foreground">Solutions Architect • Cyber Security • Modern Workplace</span>
+          <span className="text-sm text-muted-foreground">Enterprise Architecture • Cybersecurity • AI Adoption</span>
         </div>
 
         <div className="flex items-center gap-6 text-sm font-medium text-muted-foreground">

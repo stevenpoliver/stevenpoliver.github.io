@@ -4,7 +4,7 @@ export default function QuoteCard() {
       <div className="flex gap-4 items-start">
         <div className="text-4xl text-[var(--accent-yellow)] font-serif leading-none mt-1 shrink-0">"</div>
         <p className="text-sm md:text-base italic text-foreground leading-relaxed pr-2">
-          I don't just architect solutions. I partner with organisations to deliver high value outcomes that are secure, scalable and built to weather the modern IT climate.
+          My technical background keeps me grounded. A security strategy needs to make sense for the business—and for the people who have to put it into practice.
           <span className="text-4xl text-[var(--accent-yellow)] font-serif leading-none align-bottom ml-1 relative top-2">"</span>
         </p>
       </div>

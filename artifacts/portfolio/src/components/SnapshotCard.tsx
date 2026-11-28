@@ -27,7 +27,7 @@ export default function SnapshotCard() {
         <div className="flex flex-col min-w-0">
           <Shield className="w-5 h-5 text-[var(--accent-yellow)] mb-2" />
           <div className="text-base lg:text-lg font-bold text-[var(--accent-yellow)] mb-1 leading-tight">Security</div>
-          <div className="text-[0.65rem] uppercase tracking-wider text-muted-foreground font-medium">Architecture Mindset</div>
+          <div className="text-[0.65rem] uppercase tracking-wider text-muted-foreground font-medium">Architecture & Assurance</div>
         </div>
         <div className="flex flex-col min-w-0">
           <Award className="w-5 h-5 text-[var(--accent-yellow)] mb-2" />
@@ -38,7 +38,7 @@ export default function SnapshotCard() {
 
       <div className="pt-4 border-t border-white/10">
         <p className="text-[0.8rem] text-muted-foreground leading-relaxed">
-          I bring together architecture, security and delivery experience - pairing technical depth with commercial judgement to shape solutions that are secure, supportable and built around real business outcomes.
+          My experience spans engineering, consulting and architecture. That foundation helps me connect cybersecurity strategy with technical reality, balancing risk, business priorities and what an organisation can realistically sustain.
         </p>
       </div>
     </div>

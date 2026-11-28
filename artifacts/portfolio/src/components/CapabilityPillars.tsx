@@ -3,29 +3,29 @@ import { Shield, MonitorSmartphone, LayoutTemplate, Zap } from "lucide-react";
 
 const pillars = [
   {
-    title: "Cyber Security",
-    description: "Security architecture, Zero Trust thinking, governance uplift, privileged access, endpoint security, and practical risk-aligned delivery.",
+    title: "Enterprise Architecture",
+    description: "I connect business priorities, security requirements and technology decisions, helping shape principles and roadmaps that can be put into practice.",
     icon: Shield,
     color: "text-blue-400",
     bg: "bg-blue-500/10",
   },
   {
-    title: "Modern Workplace",
-    description: "Microsoft 365, Intune, Autopilot, Windows 11 transformation, endpoint management, and scalable operating environment uplift.",
+    title: "Cybersecurity Strategy & Governance",
+    description: "I help translate risk, regulatory obligations and security frameworks into practical direction, architectural assurance and prioritised improvement.",
     icon: MonitorSmartphone,
     color: "text-indigo-400",
     bg: "bg-indigo-500/10",
   },
   {
-    title: "Solution Architecture",
-    description: "Turning ideas into structured, usable, delivery-ready solutions that balance business outcomes, technical quality, and governance.",
+    title: "Security Architecture & Resilience",
+    description: "I bring technical depth across identity, privileged access, cloud and endpoint security, applying Secure by Design and Zero Trust principles to real operating environments.",
     icon: LayoutTemplate,
     color: "text-purple-400",
     bg: "bg-purple-500/10",
   },
   {
-    title: "Vibe-Coded Tooling",
-    description: "Rapid creation of practical internal platforms, portals, and accelerators to improve project execution, repeatability, and client outcomes.",
+    title: "AI Adoption & Governance",
+    description: "I explore how organisations can adopt AI with clear purpose, appropriate safeguards and practical governance—supported by hands-on experimentation and platform development.",
     icon: Zap,
     color: "text-pink-400",
     bg: "bg-pink-500/10",

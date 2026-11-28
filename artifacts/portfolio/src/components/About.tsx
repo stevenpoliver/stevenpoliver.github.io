@@ -19,7 +19,7 @@ export default function About() {
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold tracking-tight mb-8"
         >
-          A Consultant with Technical and Security depth
+          Technical foundations. Enterprise perspective.
         </motion.h2>
 
         <div className="space-y-6 text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl">
@@ -29,7 +29,7 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
           >
-            I'm a senior consultant and solution architect with a strong background across cyber security, modern workplace, Microsoft platforms, and enterprise delivery. Over the years I've worked across both strategy and implementation, helping turn complex requirements into real outcomes.
+            My career has grown from hands-on engineering and consulting into architectural leadership, with an increasing focus on enterprise cybersecurity, governance and organisational resilience.
           </motion.p>
           
           <motion.p 
@@ -38,7 +38,7 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            More recently, I've been building practical tooling and quality platforms that showcase a different way of working: faster concept-to-value, cleaner engagement structures, and solutions that can be iterated and reused.
+            I bring that technical grounding to conversations about strategy, risk and transformation. I care about making sound decisions, explaining the trade-offs and ensuring the direction we set can work in practice.
           </motion.p>
 
           <motion.p 
@@ -48,7 +48,7 @@ export default function About() {
             transition={{ delay: 0.3 }}
             className="text-foreground font-medium"
           >
-            This site exists to make that work visible.
+            Alongside my professional work, I’m developing Singulr and exploring how AI-supported platforms can make cybersecurity knowledge and governance easier to navigate.
           </motion.p>
         </div>
 

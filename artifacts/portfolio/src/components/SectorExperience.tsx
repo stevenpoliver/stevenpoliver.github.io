@@ -214,7 +214,7 @@ export default function SectorExperience() {
             transition={{ delay: 0.1 }}
             className="text-base text-muted-foreground max-w-3xl"
           >
-            {totalEngagements}+ enterprise engagements across regulated, critical and operationally complex industries. Hover any sector for the cyber and security lens applied in that environment.
+            {totalEngagements}+ enterprise engagements across my technology, consulting and architecture career, spanning regulated, critical and operationally complex industries. Hover any sector to explore its cybersecurity considerations.
           </motion.p>
         </div>
 

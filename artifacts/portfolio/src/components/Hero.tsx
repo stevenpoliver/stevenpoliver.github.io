@@ -232,7 +232,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed mb-8"
           >
-            I bring a practical, delivery-focused approach - balancing technical depth with commercial awareness to turn complex challenges into best-practice aligned solutions that deliver real client outcomes.
+            I draw on hands-on technical experience to help organisations make informed security decisions, navigate competing priorities and turn strategic direction into practical change.
           </motion.p>
 
           <motion.div 
