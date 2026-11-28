@@ -1,0 +1,1 @@
+- [Portfolio voice](portfolio-voice.md) — use personal, outcome-led language; keep positioning edits small and preserve the overall site.

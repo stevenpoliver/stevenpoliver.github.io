@@ -63,7 +63,7 @@ export default function Header() {
         <div className="flex flex-col min-w-0">
           <span className="font-bold text-base sm:text-lg tracking-tight truncate">Steven Oliver</span>
           <span className="text-xs text-muted-foreground hidden md:block">
-            Enterprise Cybersecurity • Security Architecture
+            Enterprise Architecture • Cybersecurity • AI Adoption
           </span>
         </div>
 

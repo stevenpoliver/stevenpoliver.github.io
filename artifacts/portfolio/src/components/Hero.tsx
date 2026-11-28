@@ -215,13 +215,13 @@ export default function Hero() {
               duration={3200}
               startDelay={450}
               segments={[
-                { text: "I'm an IT Consultant with strong technical expertise across Microsoft environments, combining hands-on capability with " },
-                { text: "Solutions Architecture", className: "text-[var(--accent-yellow)]" },
-                { text: ", " },
-                { text: "Cyber Security", className: "text-[var(--accent-yellow)]" },
-                { text: " and certified in building " },
+                { text: "I help organisations strengthen " },
+                { text: "cybersecurity and resilience", className: "text-[var(--accent-yellow)]" },
+                { text: ", bringing " },
+                { text: "enterprise architecture", className: "text-[var(--accent-yellow)]" },
+                { text: " and practical " },
                 { text: "AI adoption strategies", className: "text-[var(--accent-yellow)]" },
-                { text: "." },
+                { text: " together to support secure transformation." },
               ]}
             />
           </motion.h1>
