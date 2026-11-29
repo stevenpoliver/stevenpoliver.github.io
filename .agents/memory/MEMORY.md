@@ -1,1 +1,2 @@
 - [Portfolio voice](portfolio-voice.md) — use personal, outcome-led language; keep positioning edits small and preserve the overall site.
+- [Deployment assets](deployment-assets.md) — uploads are globally Git-ignored; copy approved public images into application assets for GitHub builds.

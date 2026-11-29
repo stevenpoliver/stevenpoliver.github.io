@@ -1,5 +1,5 @@
-import zeroTrustStrategyBadge from "@assets/ZTStrategyCert_1777018893177.png";
-import aiSecurityFoundationsBadge from "@assets/image_1782303543433.png";
+import zeroTrustStrategyBadge from "@/assets/zero-trust-strategy.png";
+import aiSecurityFoundationsBadge from "@/assets/ai-security-foundations.png";
 
 export interface Certification {
   id: string;

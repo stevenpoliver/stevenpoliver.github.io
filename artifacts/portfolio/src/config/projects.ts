@@ -49,7 +49,7 @@ export interface Project {
   showcase?: ProjectShowcase;
 }
 
-import singulrTeaser from "@assets/Singulr_Teaser_1786356645607.png";
+import singulrTeaser from "@/assets/singulr-teaser.png";
 
 export const PROJECTS: Project[] = [
   {
